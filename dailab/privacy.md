@@ -4,7 +4,7 @@ title: Dailab – pravila privatnosti / Privacy Policy
 
 # Dailab – pravila privatnosti
 
-Vrijedi od 9. 12. 2026.
+Vrijedi od 21. 12. 2026.
 
 Dailab je igra s jednom znanstvenom zagonetkom dnevno. Razvija je BR Labs – Bruno Rudolfi, Hrvatska, koji je i voditelj obrade tvojih podataka. Kontakt: brlabs.studio@gmail.com
 
@@ -67,6 +67,10 @@ Podsjetnike („Novi zadatak”, „Podsjetnik za niz”) uključuješ sam u Pos
 
 Kad dodirneš „Podijeli” (rezultat ili poziv u grupu), igra otvara izbornik dijeljenja na uređaju. Tekst (broj zadatka, bodovi, emojiji ili kod grupe) šalje se samo u aplikaciju koju sam izabereš.
 
+## Obrazac za dojam
+
+Na kraju zadatka igra nudi poveznicu na obrazac za dojam (Google obrasci). Obrazac je dobrovoljan, otvara se u pregledniku i ne traži e-mail ni prijavu. Igra u njega unaprijed upisuje samo podatke o zadatku: oznaku, datum, ishod, bodove, niz pokušaja (emojiji) i verziju aplikacije. Nadimak iz igre možeš upisati po želji. Molimo da ne upisuješ svoje pravo ime ni druge osobne podatke. Odgovore vidi samo BR Labs i koristi ih isključivo za poboljšanje igre.
+
 ## Tehnički zapisi
 
 Kao svaki internetski poslužitelj, naš pružatelj (Supabase) bilježi tehničke zapise zahtjeva, uključujući IP adresu, radi rada i sigurnosti sustava. Ti se zapisi automatski brišu nakon kratkog vremena (danas jedan dan, najviše sedam dana). Ne koristimo ih za praćenje ni profiliranje.
@@ -112,7 +116,7 @@ Prije verzije koja mijenja što se skuplja (na primjer reklame ili kupnja pune v
 
 # Dailab – Privacy Policy
 
-Effective 9 December 2026.
+Effective 21 December 2026.
 
 Dailab is a game with one science puzzle a day. It is developed by BR Labs – Bruno Rudolfi, Croatia, who is also the controller of your data. Contact: brlabs.studio@gmail.com
 
@@ -174,6 +178,10 @@ You turn reminders (“New puzzle”, “Streak reminder”) on yourself in Sett
 ## Sharing
 
 When you tap “Share” (a result or a group invite), the game opens your device’s share menu. The text (puzzle number, score, emojis or a group code) is sent only to the app you choose.
+
+## Feedback form
+
+At the end of a puzzle the game offers a link to a feedback form (Google Forms). The form is optional, opens in your browser and does not ask for an email address or sign-in. The game pre-fills only information about the puzzle: its ID, the date, the outcome, the score, your attempt sequence (emojis) and the app version. You may add your in-game nickname if you like. Please do not enter your real name or other personal data. Responses are seen only by BR Labs and are used only to improve the game.
 
 ## Technical logs
 

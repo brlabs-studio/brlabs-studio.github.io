@@ -202,8 +202,7 @@ We do not sell your data or give it to anyone for advertising.
 
 ## How long we keep data
 
-We keep your account data for as long as you have an account. When you delete your account, we delete it straight away: your profile, attempts, streak, group memberships, the nickname reports you made and your entitlements. Groups you owned pass to another member (an admin or the longest-standing member) and stay with them; a group with no other members is deleted. Technical logs disappear on their own after a short time (see above). Data may remain in encrypted backups for at most 45 days. Nothing is kept longer.
-
+We keep your account data for as long as you have an account. When you delete your account, we delete it straight away: your profile, attempts, streak, group memberships, the nickname reports you made and your entitlements. Groups you owned pass to another member (an admin or the longest-standing member) and stay with them; a group with no other members is deleted. Technical logs disappear on their own after a short time (see above). From time to time we make encrypted database backups so that we can restore data after a failure. We keep them for at most 45 days and then delete them, so data from a deleted account may remain in them for up to 45 days. We use backups only to restore data.
 ## Deleting your account
 
 In the app: Settings → Account → Delete account (two taps). Deletion is permanent and immediate. If you no longer have the app, see https://brlabs-studio.github.io/dailab/delete-account.html, or email brlabs.studio@gmail.com from your account’s email address.

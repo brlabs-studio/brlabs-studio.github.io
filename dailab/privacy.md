@@ -4,7 +4,7 @@ title: Dailab – pravila privatnosti / Privacy Policy
 
 # Dailab – pravila privatnosti
 
-Vrijedi od 21. 12. 2026.
+Vrijedi od 30. 12. 2026.
 
 Dailab je igra s jednom znanstvenom zagonetkom dnevno. Razvija je BR Labs – Bruno Rudolfi, Hrvatska, koji je i voditelj obrade tvojih podataka. Kontakt: brlabs.studio@gmail.com
 
@@ -90,7 +90,7 @@ Tvoje podatke ne prodajemo i ne dajemo nikome za oglašavanje.
 
 ## Koliko dugo
 
-Podatke računa čuvamo dok imaš račun. Kad obrišeš račun, brišemo ih odmah: profil, pokušaje, niz, članstva u grupama, tvoje prijave nadimaka i prava. Grupe kojima si bio vlasnik prelaze na drugog člana (admina ili najstarijeg člana) i ostaju njima; grupa bez drugih članova se briše. Tehnički zapisi nestaju sami nakon kratkog vremena (vidi gore). Trenutno ne radimo sigurnosne kopije baze; ako ih uvedemo, ova će pravila reći koliko dugo kopije postoje.
+Podatke računa čuvamo dok imaš račun. Kad obrišeš račun, brišemo ih odmah: profil, pokušaje, niz, članstva u grupama, tvoje prijave nadimaka i prava. Grupe kojima si bio vlasnik prelaze na drugog člana (admina ili najstarijeg člana) i ostaju njima; grupa bez drugih članova se briše. Tehnički zapisi nestaju sami nakon kratkog vremena (vidi gore). Povremeno radimo šifrirane sigurnosne kopije baze, da podatke možemo vratiti nakon kvara. Čuvamo ih najviše 45 dana, a zatim brišemo, pa podaci obrisanog računa mogu u njima ostati do 45 dana. Kopije koristimo samo za vraćanje podataka.
 
 ## Brisanje računa
 
@@ -116,7 +116,7 @@ Prije verzije koja mijenja što se skuplja (na primjer reklame ili kupnja pune v
 
 # Dailab – Privacy Policy
 
-Effective 21 December 2026.
+Effective 30 December 2026.
 
 Dailab is a game with one science puzzle a day. It is developed by BR Labs – Bruno Rudolfi, Croatia, who is also the controller of your data. Contact: brlabs.studio@gmail.com
 
@@ -202,7 +202,7 @@ We do not sell your data or give it to anyone for advertising.
 
 ## How long we keep data
 
-We keep your account data for as long as you have an account. When you delete your account, we delete it straight away: your profile, attempts, streak, group memberships, the nickname reports you made and your entitlements. Groups you owned pass to another member (an admin or the longest-standing member) and stay with them; a group with no other members is deleted. Technical logs disappear on their own after a short time (see above). We do not currently make database backups; if we start, this policy will say how long backups are kept.
+We keep your account data for as long as you have an account. When you delete your account, we delete it straight away: your profile, attempts, streak, group memberships, the nickname reports you made and your entitlements. Groups you owned pass to another member (an admin or the longest-standing member) and stay with them; a group with no other members is deleted. Technical logs disappear on their own after a short time (see above). Data may remain in encrypted backups for at most 45 days. Nothing is kept longer.
 
 ## Deleting your account
 

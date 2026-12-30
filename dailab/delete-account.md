@@ -26,7 +26,7 @@ Pošalji e-mail na brlabs.studio@gmail.com **s adrese svog Google računa** koji
 - članstva u grupama i prijave nadimaka koje si poslao;
 - pravo na punu verziju.
 
-Grupe kojima si bio vlasnik prelaze na drugog člana i ostaju njima (bez tebe); grupa bez drugih članova se briše. Tehnički zapisi poslužitelja (npr. IP adrese) brišu se sami nakon najviše sedam dana. Ništa ne zadržavamo dulje.
+Grupe kojima si bio vlasnik prelaze na drugog člana i ostaju njima (bez tebe); grupa bez drugih članova se briše. Tehnički zapisi poslužitelja (npr. IP adrese) brišu se sami nakon najviše sedam dana. U šifriranim sigurnosnim kopijama podaci mogu ostati najviše 45 dana. Ništa ne zadržavamo dulje.
 
 Podaci na tvom uređaju (gostovi pokušaji, postavke) brišu se kad obrišeš podatke aplikacije ili je deinstaliraš.
 
@@ -56,6 +56,6 @@ Email brlabs.studio@gmail.com **from the address of the Google Account** you use
 - your group memberships and the nickname reports you sent;
 - your full version entitlement.
 
-Groups you owned pass to another member and stay with them (without you); a group with no other members is deleted. The server’s technical logs (e.g. IP addresses) are deleted automatically after at most seven days. Nothing is kept longer.
+Groups you owned pass to another member and stay with them (without you); a group with no other members is deleted. The server’s technical logs (e.g. IP addresses) are deleted automatically after at most seven days. Data may remain in encrypted backups for at most 45 days. Nothing is kept longer.
 
 Data on your device (guest attempts, settings) is deleted when you clear the app’s data or uninstall it.
